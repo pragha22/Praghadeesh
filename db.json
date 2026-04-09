@@ -1,0 +1,577 @@
+{
+  "applications": [
+    {
+      "studentId": "lmsso3wi0",
+      "studentEmail": "praghadeesh.sridharan@anubavam.com",
+      "type": "transfer",
+      "term": "Spring 2024",
+      "status": "Submitted",
+      "id": "c4y1qe7b3",
+      "createdAt": "2026-04-02T09:07:50.983Z",
+      "updatedAt": "2026-04-02T09:07:50.983Z"
+    },
+    {
+      "studentId": "lmsso3wi0",
+      "studentEmail": "praghadeesh.sridharan@anubavam.com",
+      "type": "transfer",
+      "term": "Fall 2024",
+      "status": "Finalised",
+      "id": "partial-test-app",
+      "createdAt": "2026-04-02T09:42:00.000Z",
+      "updatedAt": "2026-04-02T09:42:00.000Z"
+    },
+    {
+      "studentId": "lmsso3wi0",
+      "studentEmail": "praghadeesh.sridharan@anubavam.com",
+      "type": "exemption",
+      "term": "Fall 2024",
+      "status": "Submitted",
+      "id": "16sh2cr91",
+      "createdAt": "2026-04-02T09:46:52.767Z",
+      "updatedAt": "2026-04-02T09:46:52.767Z"
+    },
+    {
+      "studentId": "cnfhg5at1",
+      "studentEmail": "student@univ.edu",
+      "type": "transfer",
+      "term": "Spring 2024",
+      "status": "Submitted",
+      "id": "bfjmfm5mc",
+      "createdAt": "2026-04-02T10:10:08.315Z",
+      "updatedAt": "2026-04-02T10:10:08.315Z"
+    },
+    {
+      "studentId": "new-student-id",
+      "studentEmail": "newstudent@univ.edu",
+      "type": "transfer",
+      "term": "Fall 2024",
+      "status": "Submitted",
+      "id": "hist-match-demo",
+      "createdAt": "2026-04-02T11:42:00.000Z",
+      "updatedAt": "2026-04-02T11:42:00.000Z"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "inst-partial",
+      "applicationId": "partial-test-app",
+      "name": "Global University",
+      "programme": "Computer Science",
+      "startDate": "2020-09-01",
+      "endDate": "2024-05-01",
+      "mqaCode": "MQA/123",
+      "mqfLevel": "Level 6"
+    },
+    {
+      "id": "0c78e8cg3",
+      "applicationId": "c4y1qe7b3",
+      "name": "SS",
+      "programme": "ss",
+      "startDate": "",
+      "endDate": "",
+      "mqaCode": "",
+      "mqfLevel": "Level 6"
+    },
+    {
+      "id": "pxsqfr1i1",
+      "applicationId": "46qo5ngnw",
+      "name": "SRM",
+      "programme": "diploma",
+      "startDate": "",
+      "endDate": "",
+      "mqaCode": "",
+      "mqfLevel": "Level 6 (Bachelors)"
+    },
+    {
+      "id": "b2xmp8q95",
+      "applicationId": "16sh2cr91",
+      "name": "SRM",
+      "programme": "B.E Arch",
+      "startDate": "",
+      "endDate": "",
+      "mqaCode": "",
+      "mqfLevel": "Level 6"
+    },
+    {
+      "id": "exfcncfm7",
+      "applicationId": "bfjmfm5mc",
+      "name": "dsgs",
+      "programme": "grgdsg",
+      "startDate": "",
+      "endDate": "",
+      "mqaCode": "",
+      "mqfLevel": "Level 6"
+    },
+    {
+      "id": "hist-match-inst",
+      "applicationId": "hist-match-demo",
+      "name": "Global University",
+      "programme": "Computer Science",
+      "startDate": "2021-09-01",
+      "endDate": "2025-05-01",
+      "mqaCode": "MQA/123",
+      "mqfLevel": "Level 6"
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-1",
+      "institutionId": "inst-partial",
+      "courseCode": "CS101",
+      "courseName": "Intro to Programming",
+      "creditHours": 3,
+      "grade": "A",
+      "topics": [
+        "Variables",
+        "Loops",
+        "Functions"
+      ],
+      "clos": [
+        {
+          "description": "Write basic programs",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "course-2",
+      "institutionId": "inst-partial",
+      "courseCode": "CS102",
+      "courseName": "Data Structures",
+      "creditHours": 3,
+      "grade": "A-",
+      "topics": [
+        "Arrays",
+        "Lists",
+        "Trees"
+      ],
+      "clos": [
+        {
+          "description": "Implement data structures",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "course-3",
+      "institutionId": "inst-partial",
+      "courseCode": "CS103",
+      "courseName": "Algorithms",
+      "creditHours": 3,
+      "grade": "B+",
+      "topics": [
+        "Sorting",
+        "Searching"
+      ],
+      "clos": [
+        {
+          "description": "Analyze algorithm complexity",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "course-4",
+      "institutionId": "inst-partial",
+      "courseCode": "CS104",
+      "courseName": "Database Systems",
+      "creditHours": 3,
+      "grade": "B",
+      "topics": [
+        "SQL",
+        "Normalization"
+      ],
+      "clos": [
+        {
+          "description": "Design relational databases",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "c8zuthas6",
+      "institutionId": "0c78e8cg3",
+      "startTerm": "",
+      "courseCode": "CS111",
+      "courseName": "Course1",
+      "creditHours": 3,
+      "grade": "4",
+      "topics": [
+        "dsfs",
+        "hg",
+        "uhky",
+        "gfhgf"
+      ],
+      "clos": [
+        {
+          "description": "sdfs",
+          "selfAssessment": "Met"
+        },
+        {
+          "description": "uil",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pk2fau9qf",
+      "institutionId": "pxsqfr1i1",
+      "startTerm": "",
+      "courseCode": "sda",
+      "courseName": "efsa",
+      "creditHours": 2,
+      "grade": "sfa",
+      "topics": [
+        "sdada"
+      ],
+      "clos": [
+        {
+          "description": "fafa",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "mprtcbebt",
+      "institutionId": "b2xmp8q95",
+      "startTerm": "",
+      "courseCode": "CS111",
+      "courseName": "Data Structures",
+      "creditHours": 3,
+      "grade": "A",
+      "topics": [
+        "Introduction",
+        "Syllabus"
+      ],
+      "clos": [
+        {
+          "description": "CLO 1",
+          "selfAssessment": "Met"
+        },
+        {
+          "description": "CLO 2",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "qo1a7ssjr",
+      "institutionId": "exfcncfm7",
+      "startTerm": "Fall 2023",
+      "courseCode": "CS101",
+      "courseName": "Programming Fundamentals",
+      "creditHours": 3,
+      "grade": "A",
+      "topics": [
+        "Variables",
+        "Loops",
+        "Functions",
+        "Arrays"
+      ],
+      "clos": [
+        {
+          "description": "Write basic programs using control structures",
+          "selfAssessment": "Met"
+        },
+        {
+          "description": "Implement simple algorithms",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "qo1a7ssjr-2",
+      "institutionId": "exfcncfm7",
+      "startTerm": "Fall 2023",
+      "courseCode": "CS102",
+      "courseName": "Data Structures",
+      "creditHours": 3,
+      "grade": "A-",
+      "topics": [
+        "Linked Lists",
+        "Stacks",
+        "Queues",
+        "Trees"
+      ],
+      "clos": [
+        {
+          "description": "Implement linear data structures",
+          "selfAssessment": "Met"
+        },
+        {
+          "description": "Understand non-linear data structures",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "qo1a7ssjr-3",
+      "institutionId": "exfcncfm7",
+      "startTerm": "Fall 2023",
+      "courseCode": "CS201",
+      "courseName": "Database Management",
+      "creditHours": 3,
+      "grade": "B+",
+      "topics": [
+        "SQL",
+        "Normalization",
+        "ER Diagrams"
+      ],
+      "clos": [
+        {
+          "description": "Design relational databases",
+          "selfAssessment": "Met"
+        },
+        {
+          "description": "Write complex SQL queries",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "hist-match-course",
+      "institutionId": "hist-match-inst",
+      "courseCode": "CS101",
+      "courseName": "Intro to Programming",
+      "creditHours": 3,
+      "grade": "A",
+      "topics": [
+        "Variables",
+        "Loops"
+      ],
+      "clos": [
+        {
+          "description": "Basic programming",
+          "selfAssessment": "Met"
+        }
+      ]
+    },
+    {
+      "id": "no-match-course",
+      "institutionId": "hist-match-inst",
+      "courseCode": "MATH101",
+      "courseName": "Calculus I",
+      "creditHours": 3,
+      "grade": "B",
+      "topics": [
+        "Limits",
+        "Derivatives"
+      ],
+      "clos": [
+        {
+          "description": "Solve calculus problems",
+          "selfAssessment": "Met"
+        }
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "id": "map-1",
+      "targetCourseId": "cs101",
+      "mappingMode": "one-to-one",
+      "sourceCourseIds": [
+        "course-1"
+      ],
+      "applicationId": "partial-test-app",
+      "status": "Approved",
+      "score": 90,
+      "cloScores": [
+        30,
+        30,
+        30
+      ]
+    },
+    {
+      "id": "map-2",
+      "targetCourseId": "cs102",
+      "mappingMode": "one-to-one",
+      "sourceCourseIds": [
+        "course-2"
+      ],
+      "applicationId": "partial-test-app",
+      "status": "Approved",
+      "score": 85,
+      "cloScores": [
+        25,
+        30,
+        30
+      ]
+    },
+    {
+      "id": "map-3",
+      "targetCourseId": "cs103",
+      "mappingMode": "one-to-one",
+      "sourceCourseIds": [
+        "course-3"
+      ],
+      "applicationId": "partial-test-app",
+      "status": "Approved",
+      "score": 80,
+      "cloScores": [
+        20,
+        30,
+        30
+      ]
+    },
+    {
+      "id": "map-4",
+      "targetCourseId": "cs104",
+      "mappingMode": "one-to-one",
+      "sourceCourseIds": [
+        "course-4"
+      ],
+      "applicationId": "partial-test-app",
+      "status": "Rejected",
+      "remarks": "The source course does not cover advanced normalization topics required for this exemption."
+    },
+    {
+      "id": "xicy46xcf",
+      "targetCourseId": "cs103",
+      "mappingMode": "one-to-one",
+      "sourceCourseIds": [
+        "c8zuthas6"
+      ],
+      "applicationId": "c4y1qe7b3",
+      "status": "Rejected",
+      "score": 82,
+      "cloScores": [
+        14,
+        22,
+        46
+      ],
+      "overallScore": 86
+    },
+    {
+      "id": "kl2pkpw6l",
+      "targetCourseId": "math200",
+      "mappingMode": "one-to-one",
+      "sourceCourseIds": [
+        "pk2fau9qf"
+      ],
+      "applicationId": "46qo5ngnw",
+      "status": "Pending"
+    },
+    {
+      "id": "64mtuztcc",
+      "targetCourseId": "cs102",
+      "mappingMode": "one-to-one",
+      "sourceCourseIds": [
+        "mprtcbebt"
+      ],
+      "applicationId": "16sh2cr91",
+      "status": "Approved",
+      "cloScores": [
+        44,
+        15,
+        25
+      ],
+      "score": 84,
+      "overallScore": 84
+    },
+    {
+      "id": "m_student_univ_1",
+      "applicationId": "bfjmfm5mc",
+      "targetCourseId": "cs103",
+      "sourceCourseIds": [
+        "qo1a7ssjr"
+      ],
+      "mappingMode": "one-to-one",
+      "status": "Approved",
+      "score": 31,
+      "cloScores": [
+        1,
+        30,
+        0
+      ],
+      "overallScore": 85,
+      "remarks": ""
+    },
+    {
+      "id": "m_student_univ_2",
+      "applicationId": "bfjmfm5mc",
+      "targetCourseId": "db301",
+      "sourceCourseIds": [
+        "qo1a7ssjr-2"
+      ],
+      "mappingMode": "one-to-one",
+      "status": "Rejected",
+      "score": 0,
+      "cloScores": [
+        0,
+        0,
+        0
+      ],
+      "overallScore": 0,
+      "remarks": ""
+    },
+    {
+      "id": "m_student_univ_3",
+      "applicationId": "bfjmfm5mc",
+      "targetCourseId": "db301",
+      "sourceCourseIds": [
+        "qo1a7ssjr-3"
+      ],
+      "mappingMode": "one-to-one",
+      "status": "Pending",
+      "score": 0,
+      "cloScores": [
+        0,
+        0,
+        0
+      ],
+      "overallScore": 0,
+      "remarks": ""
+    },
+    {
+      "id": "hist-match-mapping-1",
+      "applicationId": "hist-match-demo",
+      "targetCourseId": "cs101",
+      "sourceCourseIds": [
+        "hist-match-course"
+      ],
+      "mappingMode": "one-to-one",
+      "status": "Pending",
+      "score": 0,
+      "cloScores": [
+        0,
+        0,
+        0
+      ],
+      "overallScore": 0,
+      "remarks": ""
+    }
+  ],
+  "users": [
+    {
+      "uid": "lmsso3wi0",
+      "email": "praghadeesh.sridharan@anubavam.com",
+      "role": "registry",
+      "displayName": "praghadeesh.sridharan"
+    },
+    {
+      "uid": "iv3qvihw2",
+      "email": "student@gmail.com",
+      "role": "student",
+      "displayName": "student"
+    },
+    {
+      "uid": "cnfhg5at1",
+      "email": "student@univ.edu",
+      "role": "student",
+      "displayName": "student"
+    },
+    {
+      "uid": "2pll2z8v8",
+      "email": "student@uni.edu",
+      "role": "student",
+      "displayName": "student"
+    },
+    {
+      "uid": "new-student-id",
+      "email": "newstudent@univ.edu",
+      "role": "student",
+      "displayName": "New Student"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Creatrix Campus Color Palette */
+  --color-crx-primary: #5356D2;
+  --color-crx-primary-dark: #4245A8;
+  --color-crx-primary-light: #6366F1;
+  
+  --color-crx-success: #10B981;
+  --color-crx-warning: #F59E0B;
+  --color-crx-error: #EF4444;
+  --color-crx-info: #3B82F6;
+  
+  --color-crx-gray-900: #111827;
+  --color-crx-gray-800: #1F2937;
+  --color-crx-gray-700: #374151;
+  --color-crx-gray-600: #4B5563;
+  --color-crx-gray-500: #6B7280;
+  --color-crx-gray-400: #9CA3AF;
+  --color-crx-gray-300: #D1D5DB;
+  --color-crx-gray-200: #E5E7EB;
+  --color-crx-gray-100: #F3F4F6;
+  --color-crx-gray-50: #F9FAFB;
+  
+  --color-crx-blue-tint-1: #E9F0FF;
+  --color-crx-blue-tint-2: #F9FAFE;
+  
+  /* Spacing & Radius */
+  --radius-crx-sm: 4px;
+  --radius-crx: 8px;
+  --radius-crx-md: 12px;
+  --radius-crx-lg: 16px;
+  
+  /* Shadows */
+  --shadow-crx-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-crx: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-crx-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-crx-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-crx-gray-50 text-crx-gray-700 antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-crx-gray-900 font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .crx-card {
+    @apply bg-white border border-crx-gray-200 rounded-crx-md p-6 shadow-crx-sm transition-all duration-200 hover:shadow-crx-md hover:border-crx-gray-300;
+  }
+  
+  .crx-btn-primary {
+    @apply bg-crx-primary text-white px-5 py-2.5 rounded-crx font-medium transition-all duration-150 hover:bg-crx-primary-dark hover:-translate-y-px active:translate-y-0 disabled:opacity-50 disabled:pointer-events-none shadow-crx-sm;
+  }
+  
+  .crx-btn-secondary {
+    @apply bg-white text-crx-gray-700 border border-crx-gray-300 px-5 py-2.5 rounded-crx font-medium transition-all duration-150 hover:bg-crx-gray-50 hover:-translate-y-px active:translate-y-0 shadow-crx-sm;
+  }
+  
+  .crx-input {
+    @apply w-full px-4 py-2.5 border border-crx-gray-300 rounded-crx text-sm transition-all duration-150 focus:border-crx-primary focus:ring-4 focus:ring-crx-primary/10 outline-none placeholder:text-crx-gray-400;
+  }
+  
+  .crx-label {
+    @apply block text-sm font-medium text-crx-gray-700 mb-2;
+  }
+  
+  .crx-badge {
+    @apply px-2.5 py-0.5 rounded-full text-xs font-semibold uppercase tracking-wider;
+  }
+  
+  .crx-badge-success { @apply bg-crx-success/10 text-crx-success border border-crx-success/20; }
+  .crx-badge-warning { @apply bg-crx-warning/10 text-crx-warning border border-crx-warning/20; }
+  .crx-badge-error { @apply bg-crx-error/10 text-crx-error border border-crx-error/20; }
+  .crx-badge-info { @apply bg-crx-info/10 text-crx-info border border-crx-info/20; }
+  .crx-badge-neutral { @apply bg-crx-gray-100 text-crx-gray-600 border border-crx-gray-200; }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-crx-gray-200 rounded-full hover:bg-crx-gray-300 transition-colors;
+  }
+}
